@@ -13,74 +13,89 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preload" href="fonts/Figtree-Black.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="sheep.css">
+<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
 </head>
 <body>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <nav class="nav" aria-label="Main">
-      <a class="brand" href="./"><img src="img/icon-180.png" alt="" width="36" height="36">Devosheep</a>
-      <ul>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#questions">Questions</a></li>
-      </ul>
-      <a class="btn btn-sun" href="https://testflight.apple.com/join/34c2REZY">Join the beta</a>
-    </nav>
-
-    <div class="hero-grid">
-      <div>
+<header class="story" id="top">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="./"><img src="img/icon-180.png" alt="" width="36" height="36">Devosheep</a>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#wardrobe">Your sheep</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#questions">Questions</a></li>
+    </ul>
+    <a class="btn btn-sun" href="https://testflight.apple.com/join/34c2REZY">Join the beta</a>
+  </nav>
+  <div class="stage">
+    <div class="sky" aria-hidden="true"><i class="stars"></i><i class="moon"></i><i class="sun"></i></div>
+    <div class="hill" aria-hidden="true"><span class="clock" id="clock">5:58</span></div>
+    <div class="sheep-slot live-sheep" id="storySheep" role="button" tabindex="0" aria-label="Your sheep. Tap to say hello.">
+      <img src="img/sheep-sleepy.webp" alt="" width="272" height="272">
+      <span class="zz" aria-hidden="true"><b>z</b><b>z</b><b>Z</b></span>
+    </div>
+    <div class="chapters wrap">
+      <div class="chapter on" data-at="0">
         <h1><span class="line"><span>Pray first.</span></span><span class="line"><span>Scroll later.</span></span></h1>
         <p class="lede">Devosheep keeps the apps you pick locked each morning, and opens them once you've spent time with God.</p>
         <div class="hero-actions">
           <a class="btn btn-sun" href="https://testflight.apple.com/join/34c2REZY">Join the free beta</a>
-          <a class="btn btn-ghost" href="#how">See how it works</a>
-        </div>
-
-        <div class="lock" aria-live="polite">
-          <div class="lock-sheep">
-            <img class="asleep" src="img/sheep-sleepy.webp" alt="" width="272" height="272">
-            <img class="awake" src="img/sheep-happy.webp" alt="" width="480" height="474">
-          </div>
-          <div>
-            <p class="lock-status" id="lockStatus">4 apps are waiting</p>
-            <p class="lock-sub" id="lockSub">Locked since 6:00. Today's devotion opens them.</p>
-          </div>
-          <ul class="apps" aria-label="Locked apps">
-            <li><i style="background:#FF6B8B"></i>Social</li>
-            <li><i style="background:#5B7CFA"></i>Videos</li>
-            <li><i style="background:#22B8A6"></i>News</li>
-            <li><i style="background:#FF8A5B"></i>Games</li>
-          </ul>
-          <button class="btn btn-sun amen" id="amen" type="button" aria-pressed="false">Say Amen</button>
+          <a class="btn btn-ghost" href="#morning">Scroll through a morning</a>
         </div>
       </div>
-      <div class="shot hero-shot"><img src="img/devotion.webp" alt="Devosheep's devotion page: Are you trying to do God's job of providing? Proverbs 16:33, from Spurgeon's Morning and Evening." width="603" height="1311"></div>
+      <div class="chapter" data-at=".15" id="morning">
+        <h2>6:00. Your apps lock.</h2>
+        <p class="lede">Pick them with Apple's Screen Time. They stay shut until you've prayed, or until 9:00 at the latest.</p>
+        <ul class="apps locked" aria-label="Locked apps">
+          <li><i style="background:#FF6B8B"></i>Social</li><li><i style="background:#5B7CFA"></i>Videos</li><li><i style="background:#22B8A6"></i>News</li><li><i style="background:#FF8A5B"></i>Games</li>
+        </ul>
+      </div>
+      <div class="chapter" data-at=".31">
+        <h2>Ten minutes with God</h2>
+        <p class="lede">A devotion for your season of life, every morning of the year. Your sheep walks along while you read.</p>
+        <div class="reading" aria-hidden="true">
+          <div class="reading-text" id="readingText">
+            <b>Are you trying to do God's job of providing?</b>
+            <q>The lot is cast into the lap, but its every decision is from the LORD.</q>
+            <small>Proverbs 16:33</small>
+            <span>If the Lord decides how the lot falls, whose plan is our whole life? If he guides the simple throw of a lot, how much more does he guide the events of our whole lives.</span>
+          </div>
+          <div class="reading-bar"><i id="readingBar"></i></div>
+        </div>
+      </div>
+      <div class="chapter" data-at=".56">
+        <h2>Tick off your morning</h2>
+        <p class="lede">Each step you finish pours a colour into your sheep's wool.</p>
+        <ul class="checklist" id="checklist">
+          <li style="--c:#FF6B5E">Make the bed</li>
+          <li style="--c:#FFB72B">Drink a glass of water</li>
+          <li style="--c:#22B8A6">Open the curtains</li>
+        </ul>
+      </div>
+      <div class="chapter" data-at=".81">
+        <h2>Amen. Your apps are free.</h2>
+        <p class="lede">Have a blessed day. Your sheep will be here tomorrow morning.</p>
+        <ul class="apps unlocked" aria-label="Unlocked apps">
+          <li><i style="background:#FF6B8B"></i>Social</li><li><i style="background:#5B7CFA"></i>Videos</li><li><i style="background:#22B8A6"></i>News</li><li><i style="background:#FF8A5B"></i>Games</li>
+        </ul>
+        <div class="hero-actions"><a class="btn btn-ink" href="https://testflight.apple.com/join/34c2REZY">Join the free beta</a></div>
+      </div>
     </div>
+    <div class="conf" id="confetti" aria-hidden="true"></div>
   </div>
 </header>
 
 <main>
-<section id="how" class="steps" aria-labelledby="how-h">
-  <div class="step reveal">
-    <h2 id="how-h">How it works</h2>
-    <div class="card-lock" aria-hidden="true"><img src="img/sheep-sleepy.webp" alt=""><b>4 apps waiting</b><span>Unlock by 9:00</span></div>
-    <p>At 6:00 the apps you chose lock.</p>
-  </div>
-  <div class="step reveal">
-    <div class="shot"><img src="img/devotion.webp" alt="Today's devotion with its Scripture and a sheep walking along the progress line." width="603" height="1311" loading="lazy"></div>
-    <p>Then you read today's devotion.</p>
-  </div>
-  <div class="step reveal">
-    <div class="shot"><img src="img/today.webp" alt="The Today screen: Morning done, with the week's mornings ticked." width="603" height="1311" loading="lazy"></div>
-    <p>Tick your morning steps, if you set any.</p>
-  </div>
-  <div class="step reveal">
-    <div class="shot"><img src="img/complete.webp" alt="Devotion complete: a cheering sheep on green." width="603" height="1311" loading="lazy"></div>
-    <p>Then your apps are free.</p>
-  </div>
+<section class="inside" aria-labelledby="inside-h">
+  <h2 id="inside-h" class="reveal">Inside the app</h2>
+  <ul>
+    <li class="reveal"><div class="shot"><img src="img/devotion.webp" alt="Today's devotion: Are you trying to do God's job of providing? With Proverbs 16:33." width="603" height="1311" loading="lazy"></div><p>Today's devotion</p></li>
+    <li class="reveal"><div class="shot"><img src="img/complete.webp" alt="Devotion complete: a cheering sheep on green." width="603" height="1311" loading="lazy"></div><p>Amen, and done</p></li>
+    <li class="reveal"><div class="shot"><img src="img/today.webp" alt="The Today screen: Morning done, with this week's mornings." width="603" height="1311" loading="lazy"></div><p>Your morning</p></li>
+    <li class="reveal"><div class="shot"><img src="img/bible.webp" alt="The Bible tab open at John 1 in the Berean Standard Bible." width="603" height="1311" loading="lazy"></div><p>The whole Bible</p></li>
+  </ul>
 </section>
 
 <section id="features" class="board" aria-labelledby="feat-h">
@@ -133,9 +148,20 @@
   </div>
 </section>
 
+<section id="wardrobe" class="wardrobe" aria-labelledby="ward-h">
+  <div class="ward-sheep live-sheep" id="wardSheep" role="button" tabindex="0" aria-label="Your sheep in its outfit. Tap to say hello."><img src="img/sheep-happy.webp" alt="" width="480" height="474"></div>
+  <div class="ward-panel">
+    <h2 id="ward-h" class="reveal">Dress your sheep</h2>
+    <p class="reveal">Every morning with God earns your sheep something new to wear. Try a few on.</p>
+    <fieldset class="reveal"><legend>On its head</legend><div class="chips" data-slot="head"></div></fieldset>
+    <fieldset class="reveal"><legend>Round its neck</legend><div class="chips" data-slot="neck"></div></fieldset>
+    <fieldset class="reveal"><legend>Wool</legend><div class="chips" data-slot="wool"></div></fieldset>
+  </div>
+</section>
+
 <section id="pricing" class="price" aria-labelledby="price-h">
-  <h2 id="price-h" class="reveal">Every devotion is <span class="tag">free</span></h2>
-  <div class="price-row reveal">
+  <h2 id="price-h">Every devotion is <span class="tag">free</span></h2>
+  <div class="price-row">
     <div>
       <p>The app lock, every devotion, the Bible read aloud, the alarm and the Watch app cost nothing. Free shows a small banner in Settings, never during your morning.</p>
       <ul>
@@ -151,28 +177,28 @@
 
 <section id="questions" class="faq" aria-labelledby="faq-h">
   <div class="faq-inner">
-    <h2 id="faq-h" class="reveal">Questions</h2>
-    <details open class="reveal">
+    <h2 id="faq-h">Questions</h2>
+    <details open>
       <summary>Which apps does it lock?</summary>
       <p>The ones you pick with Apple's Screen Time picker. They lock at your morning start time (6:00 unless you change it) and open when today's devotion and your checklist are done. At your fallback time (9:00 by default) they open whatever happens.</p>
     </details>
-    <details class="reveal">
+    <details>
       <summary>Can I get stuck?</summary>
       <p>No. The fallback time always unlocks your apps, and if a read-aloud check fails three times you can type it instead.</p>
     </details>
-    <details class="reveal">
+    <details>
       <summary>What happens to my voice and camera?</summary>
       <p>They're checked on your iPhone and thrown away. Devosheep keeps only the result, like "passed". There's no Devosheep server and no account. Read the <a href="privacy">Privacy Policy</a>.</p>
     </details>
-    <details class="reveal">
+    <details>
       <summary>Do I need the alarm?</summary>
       <p>No. Most people start with just the morning lock and a reminder. Turn the alarm on in Settings whenever you like.</p>
     </details>
-    <details class="reveal">
+    <details>
       <summary>Which Bible translations are there?</summary>
       <p>The Berean Standard Bible (the default), the King James Version and the World English Bible, all free.</p>
     </details>
-    <details class="reveal">
+    <details>
       <summary>When is it on the App Store?</summary>
       <p>Soon. Until then, the beta is open to everyone on TestFlight.</p>
     </details>
@@ -180,8 +206,8 @@
 </section>
 
 <section class="cta" aria-labelledby="cta-h">
-  <h2 id="cta-h" class="reveal">Ready for tomorrow?</h2>
-  <div class="cta-mid reveal">
+  <h2 id="cta-h">Ready for tomorrow?</h2>
+  <div class="cta-mid">
     <div class="cta-btns">
       <a class="btn btn-ink" href="https://testflight.apple.com/join/34c2REZY">Join the beta</a>
       <span>or</span>
@@ -189,16 +215,17 @@
     </div>
     <p>The beta opens in Apple's TestFlight app on your iPhone.</p>
   </div>
-  <p class="reveal" style="font-weight:900;font-size:clamp(28px,3vw,44px);letter-spacing:-.03em">Your sheep is waiting.</p>
+  <p style="font-weight:900;font-size:clamp(28px,3vw,44px);letter-spacing:-.03em">Your sheep is waiting.</p>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="foot-pic"><img src="img/sheep-happy.webp" alt="Devosheep's sheep, smiling." width="480" height="474" loading="lazy"></div>
+  <div class="foot-pic"><div class="foot-sheep live-sheep" id="footSheep" role="button" tabindex="0" aria-label="Devosheep's sheep. Tap to say hello."><img src="img/sheep-happy.webp" alt="" width="480" height="474" loading="lazy"></div></div>
   <div class="foot-menu">
     <a class="brand" href="#top"><img src="img/icon-180.png" alt="" width="36" height="36">Devosheep</a>
     <ul>
-      <li><a href="#how">How it works</a></li>
+      <li><a href="#morning">A morning</a></li>
+      <li><a href="#wardrobe">Your sheep</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#questions">Questions</a></li>
       <li><a href="support">Help & support</a></li>
@@ -213,6 +240,6 @@
   </div>
 </footer>
 
-<script src="site.js" defer></script>
+<script type="module" src="story.js"></script>
 </body>
 </html>

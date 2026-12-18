@@ -1,0 +1,24 @@
+.sheep :is(.bd,.shd,.leg,.blink,.lid,.look,.ear,.arm,.swing,.snore,.tail,.ringing,.lift,.wv,.prop){transform-box:fill-box}.sheep .bd{transform-origin:50% 100%}
+.breathe .bd{animation:breathe 3.6s ease-in-out infinite}.dozy.breathe .bd{animation-duration:5.2s}
+@keyframes breathe{50%{transform:scale(1.012,.978)}}
+.hop .bd{animation:hop 1.5s cubic-bezier(.3,0,.4,1) infinite}.hop .shd{transform-origin:50% 50%;animation:hopsh 1.5s cubic-bezier(.3,0,.4,1) infinite}
+@keyframes hop{0%,52%,100%{transform:none}10%{transform:scale(1.07,.9)}26%{transform:translateY(-9%) scale(.96,1.05)}40%{transform:scale(1.06,.92)}}
+@keyframes hopsh{0%,52%,100%{transform:none}26%{transform:scale(.72)}}
+.shake .bd{animation:shake .5s linear infinite}@keyframes shake{25%{transform:rotate(-1.800deg)}75%{transform:rotate(1.800deg)}}
+.waddle .bd{animation:waddle 1s ease-in-out infinite}@keyframes waddle{0%,100%{transform:rotate(-4deg)}25%,75%{transform:translateY(-3%)}50%{transform:rotate(4deg)}}
+.trot .bd{animation:trotb .62s ease-in-out infinite}@keyframes trotb{50%{transform:translateY(-2%)}}
+.leg{transform-origin:50% 0;animation:leg .62s ease-in-out infinite alternate}.leg.l1,.leg.l2{animation-delay:-.62s}@keyframes leg{0%{transform:rotate(16deg)}100%{transform:rotate(-16deg)}}
+.blink{transform-origin:50% 50%;animation:blink 4.6s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
+.lid{transform-origin:50% 0;transform:scaleY(0);animation:lid 4.6s infinite}@keyframes lid{0%,93%,100%{transform:scaleY(0)}96%,97.500%{transform:scaleY(1)}}
+.look{animation:look 6.4s ease-in-out infinite}@keyframes look{0%,38%,100%{transform:none}44%,60%{transform:translateX(5px)}66%,84%{transform:translateX(-5px)}}
+.dozy .look{animation-name:look2}@keyframes look2{0%,38%,100%{transform:none}44%,60%{transform:translate(2px,0)}66%,84%{transform:translate(-2px,0)}}
+.ear{animation:ear 5.3s ease-in-out infinite}.ear.el{transform-origin:100% 40%}.ear.er{transform-origin:0 40%;animation-delay:-.1s}@keyframes ear{0%,78%,100%{transform:none}82%,90%{transform:rotate(-14deg)}86%{transform:rotate(8deg)}}
+.hop .ear,.shake .ear{animation-duration:1.5s}.shake .ear{animation-duration:.5s}
+.arm{transform-origin:50% 100%}.arm.wl{animation:wl .75s ease-in-out infinite alternate}.arm.wr{animation:wl .75s ease-in-out infinite alternate-reverse}@keyframes wl{0%{transform:rotate(-12deg)}100%{transform:rotate(14deg)}}
+.swing{transform-origin:20% 0;animation:swing 2.4s ease-in-out infinite alternate}@keyframes swing{0%{transform:rotate(-7deg)}100%{transform:rotate(8deg)}}
+.snore{transform-origin:50% 50%;animation:snore 5.2s ease-in-out infinite}.snore{animation-duration:3.6s}@keyframes snore{50%{transform:scale(1.5)}}
+.tail{transform-origin:100% 60%;animation:swing .5s ease-in-out infinite alternate}
+.ringing{transform-origin:50% 50%;animation:shake .22s linear infinite}.lift{animation:lift 1.6s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-34px)}}
+.wv{animation:wv 3.2s linear infinite}.wv.w1{animation-duration:4.1s;animation-direction:reverse}.wv.w2{animation-duration:3.7s}@keyframes wv{100%{transform:translateX(44px)}}
+.conf{position:absolute;inset:0;overflow:hidden;pointer-events:none}.conf i{position:absolute;width:9px;height:14px;border-radius:2px;animation:conf 3.4s linear infinite}@keyframes conf{0%{transform:translateY(-120px) rotate(0)}100%{transform:translateY(900px) rotate(760deg)}}
+@media (prefers-reduced-motion:reduce){.sheep *,.conf i,[class*=loop]{animation:none!important}}
