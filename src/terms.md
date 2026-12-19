@@ -1,12 +1,10 @@
 # Terms of Use
 
-> **Draft for legal review.** These terms haven't been reviewed by a lawyer yet and aren't legal advice. Text in [square brackets] must be filled in or decided before release.
-
-Effective date: December 18, 2026
+Effective date: December 19, 2026
 
 These terms are an agreement between you and Atreo Jae Cabalu ("we", "us") about using Devosheep ("the app"). By using the app, you agree to them. If you don't agree, please don't use the app.
 
-They apply together with Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (the "Standard EULA"). [Counsel to confirm which document applies if the two differ.] Our [Privacy Policy](privacy) explains how the app handles your information.
+They apply together with Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (the "Standard EULA"). If there is any conflict between these terms and the Standard EULA, the Standard EULA controls to the extent required by Apple's App Store terms, and these terms apply to all other matters. Our [Privacy Policy](privacy) explains how the app handles your information.
 
 ## Who can use Devosheep
 
@@ -57,7 +55,7 @@ App lock uses Apple's Screen Time to shield the apps you choose from your mornin
 
 ## Scripture and devotional content
 
-The King James Version, World English Bible and Berean Standard Bible texts and C. H. Spurgeon's *Morning and Evening* are in the public domain. Other text, design and content in the app belong to us.
+The King James Version (KJV), American Standard Version (ASV), World English Bible (WEB), and Berean Standard Bible (BSB) texts, C. H. Spurgeon's *Morning and Evening*, and Samuel Bagster's *Daily Light on the Daily Path* are in the public domain. The Literal Standard Version (LSV) is licensed under CC BY-SA 4.0. Other text, design and content in the app belong to us.
 
 ## Fair use of the app
 
@@ -82,7 +80,7 @@ To the extent the law allows, the app is provided "as is" and "as available". We
 
 ## Limitation of liability
 
-To the extent the law allows, we aren't liable for indirect or consequential losses, such as missed appointments, flights or work, or lost income. Our total liability for any claim about the app is limited to the amount you paid us for the app in the 12 months before the claim. [Counsel to confirm the cap.]
+To the extent the law allows, we aren't liable for indirect or consequential losses, such as missed appointments, flights or work, or lost income. Our total liability for any claim about the app is limited to the amount you paid us for the app in the 12 months before the claim.
 
 Nothing in these terms limits any liability or consumer rights that can't be limited under the law where you live.
 
@@ -92,7 +90,7 @@ These terms are between you and us, not Apple. The parts of the Standard EULA th
 
 ## Governing law
 
-[To be decided with counsel.]
+These terms are governed by the laws of the Republic of the Philippines, without regard to conflict-of-law rules. If you live in another country—including Japan or the United States—nothing in these terms takes away any mandatory consumer protection rights or local legal remedies that apply where you live.
 
 ## Contact
 

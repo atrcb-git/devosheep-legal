@@ -1,8 +1,6 @@
 # Privacy Policy
 
-> **Draft for legal review.** This policy hasn't been reviewed by a lawyer yet and isn't legal advice. Text in [square brackets] must be filled in before release.
-
-Effective date: December 18, 2026
+Effective date: December 19, 2026
 
 Devosheep ("the app") is made by Atreo Jae Cabalu ("we", "us"). This policy explains what the app does with your information.
 
@@ -61,7 +59,7 @@ Apple handles App Store payments, iCloud, and the on-device speech and camera fe
 
 ### Google AdMob
 
-On the Free plan, banner ads appear only in Settings and the credit store. Premium removes those banners. Every plan can choose to watch a rewarded ad for snooze credits. There are no interstitial ads. Ads never appear on the Alarm home, alarm, mission, devotion, morning summary, check-in, or routine-lock screens, and rewarded ads aren't offered while an alarm is ringing.
+On the Free plan, banner ads appear only in My Walk, Settings, and the credit store. Premium removes those banners. Every plan can choose to watch a rewarded ad for snooze credits. There are no interstitial ads. Ads never appear on the Today home, Bible, alarm, mission, devotion, morning summary, check-in, or routine-lock screens, and rewarded ads aren't offered while an alarm is ringing.
 
 To show non-personalized ads, measure them and prevent fraud, Google's ad software may collect information such as device identifiers, your IP address and the approximate location it implies, device and app details, and how you interact with ads. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
@@ -70,10 +68,6 @@ To show non-personalized ads, measure them and prevent fraud, Google's ad softwa
 - **Never shared with the ad software:** your voice, camera, motion, heart rate or other health data, Screen Time data, mission results, wake-up history, or credits.
 
 Premium removes banners. Rewarded ads remain available only when you choose to watch one for credits.
-
-### RevenueCat (purchases)
-
-We use RevenueCat to check subscriptions and credit purchases. RevenueCat receives a random ID created by the app, your App Store purchase and transaction history, and basic device details such as iOS version, App Store country and IP address. It doesn't receive your name, email address or Apple Account. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy/).
 
 ## Children
 
