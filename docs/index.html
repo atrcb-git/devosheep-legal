@@ -89,13 +89,15 @@
 
 <main>
 <section class="inside" aria-labelledby="inside-h">
-  <h2 id="inside-h" class="reveal">Inside the app</h2>
-  <ul>
-    <li class="reveal"><div class="shot"><img src="img/devotion.webp" alt="Today's devotion: Are you trying to do God's job of providing? With Proverbs 16:33." width="603" height="1311" loading="lazy"></div><p>Today's devotion</p></li>
-    <li class="reveal"><div class="shot"><img src="img/complete.webp" alt="Devotion complete: a cheering sheep on green." width="603" height="1311" loading="lazy"></div><p>Amen, and done</p></li>
-    <li class="reveal"><div class="shot"><img src="img/today.webp" alt="The Today screen: Morning done, with this week's mornings." width="603" height="1311" loading="lazy"></div><p>Your morning</p></li>
-    <li class="reveal"><div class="shot"><img src="img/bible.webp" alt="The Bible tab open at John 1 in the Berean Standard Bible." width="603" height="1311" loading="lazy"></div><p>The whole Bible</p></li>
-  </ul>
+  <div class="inside-inner">
+    <h2 id="inside-h" class="reveal">Inside the app</h2>
+    <ul>
+      <li class="reveal"><div class="phone"><div class="phone-screen"><img src="img/devotion.webp" alt="Today's devotion: Are you trying to do God's job of providing? With Proverbs 16:33." width="603" height="1311" loading="lazy"></div></div><p>Today's devotion</p></li>
+      <li class="reveal"><div class="phone"><div class="phone-screen"><img src="img/complete.webp" alt="Devotion complete: a cheering sheep on green." width="603" height="1311" loading="lazy"></div></div><p>Amen, and done</p></li>
+      <li class="reveal"><div class="phone"><div class="phone-screen"><img src="img/today.webp" alt="The Today screen: Morning done, with this week's mornings." width="603" height="1311" loading="lazy"></div></div><p>Your morning</p></li>
+      <li class="reveal"><div class="phone"><div class="phone-screen"><img src="img/bible.webp" alt="The Bible tab open at John 1 in the Berean Standard Bible." width="603" height="1311" loading="lazy"></div></div><p>The whole Bible</p></li>
+    </ul>
+  </div>
 </section>
 
 <section id="features" class="board" aria-labelledby="feat-h">
@@ -160,17 +162,53 @@
 </section>
 
 <section id="pricing" class="price" aria-labelledby="price-h">
-  <h2 id="price-h">Every devotion is <span class="tag">free</span></h2>
-  <div class="price-row">
-    <div>
-      <p>The app lock, every devotion, the Bible read aloud, the alarm and the Watch app cost nothing. Free shows a small banner in Settings, never during your morning.</p>
-      <ul>
-        <li>Premium adds the devotions read aloud, the reader and archive, reading plans, your stats, and no ads.</li>
-      </ul>
+  <div class="price-inner">
+    <div class="price-head reveal">
+      <h2 id="price-h">Every devotion is free<span class="dot">.</span></h2>
+      <p class="price-lede">The app lock, every devotion, the Bible read aloud, the alarm, and the Watch app cost nothing. Upgrade only if you want extras.</p>
     </div>
-    <div>
-      <a class="btn btn-sun" href="https://testflight.apple.com/join/34c2REZY">Try it free</a>
-      <p class="sub">Premium: $2.99 a month or $19.99 a year,<br>with 2 weeks free.</p>
+    <div class="tiers">
+      <article class="tier tier-free reveal">
+        <div class="tier-top">
+          <h3>Free</h3>
+          <span class="tier-pill">Included for everyone</span>
+        </div>
+        <div class="tier-price">
+          <b>$0</b><span>forever</span>
+          <p class="tier-alt">No account or card required</p>
+        </div>
+        <ul class="tier-list">
+          <li>Morning app lock with Apple Screen Time</li>
+          <li>Every daily devotion, all year</li>
+          <li>The whole Bible, read aloud</li>
+          <li>Alarm with no snooze &amp; Apple Watch app</li>
+        </ul>
+        <div class="tier-foot">
+          <a class="btn btn-sun tier-cta" href="https://testflight.apple.com/join/34c2REZY">Try it free</a>
+          <p class="tier-note">Shows a small banner in Settings, never during your morning.</p>
+        </div>
+      </article>
+      <article class="tier tier-pro reveal">
+        <div class="tier-top">
+          <h3>Premium</h3>
+          <span class="tier-pill">2 weeks free</span>
+        </div>
+        <div class="tier-price">
+          <b>$2.99</b><span>/ month</span>
+          <p class="tier-alt">or <strong>$19.99 / year</strong></p>
+        </div>
+        <ul class="tier-list">
+          <li>Everything in Free, with no ads</li>
+          <li>Daily devotions read aloud</li>
+          <li>Devotion reader and full archive</li>
+          <li>Reading plans</li>
+          <li>Your morning stats</li>
+        </ul>
+        <div class="tier-foot">
+          <a class="btn btn-ghost tier-cta" href="https://testflight.apple.com/join/34c2REZY">Start 2-week free trial</a>
+          <p class="tier-note">Optional upgrade inside the app. Cancel anytime.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
