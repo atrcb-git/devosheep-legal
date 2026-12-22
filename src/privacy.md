@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: December 19, 2026
+Effective date: December 22, 2026
 
 Devosheep ("the app") is made by Atreo Jae Cabalu ("we", "us"). This policy explains what the app does with your information.
 
@@ -61,7 +61,7 @@ Apple handles App Store payments, iCloud, and the on-device speech and camera fe
 
 On the Free plan, banner ads appear only in My Walk, Settings, and the credit store. Premium removes those banners. Every plan can choose to watch a rewarded ad for snooze credits. There are no interstitial ads. Ads never appear on the Today home, Bible, alarm, mission, devotion, morning summary, check-in, or routine-lock screens, and rewarded ads aren't offered while an alarm is ringing.
 
-To show non-personalized ads, measure them and prevent fraud, Google's ad software may collect information such as device identifiers, your IP address and the approximate location it implies, device and app details, and how you interact with ads. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+To show non-personalized ads, measure them and prevent fraud, Google's ad software may collect information such as device identifiers, your IP address and the approximate location it implies, device and app details, crash and performance data, which ads you've seen, and how you interact with them. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 - **Tracking:** Devosheep always requests non-personalized ads, doesn't access the advertising identifier for tracking, and doesn't show Apple's App Tracking Transparency prompt.
 - **EEA, UK and Switzerland:** Google's consent message asks for your choices first. You can change them in Devosheep › Settings › Your privacy › Ad privacy choices.
